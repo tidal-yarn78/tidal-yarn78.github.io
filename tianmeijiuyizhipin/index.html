@@ -1,0 +1,970 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天美九一制品厂_工业密封件定制生产_精密橡塑加工厂家</title>
+<meta name="description" content="天美九一制品厂专注工业密封件定制生产与精密橡塑加工，提供橡胶密封圈、硅胶件、聚氨酯制品研发、打样、批量生产一站式服务，交期稳定，品质可控。">
+<style>
+:root{
+  --main:#1d5f6b;
+  --main-dark:#12414a;
+  --accent:#e07a3f;
+  --accent-soft:#f6e3d6;
+  --bg:#f2f6f7;
+  --card:#ffffff;
+  --text:#1b2b30;
+  --muted:#5b6f75;
+  --line:#d7e2e5;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,65,74,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--main);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* —— 顶部导航 —— */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.6rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--main-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo span.mark{
+  width:2rem;height:2rem;border-radius:8px;
+  background:linear-gradient(135deg,var(--main),var(--accent));
+  color:#fff;font-size:.95rem;display:grid;place-items:center;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.4rem .65rem;font-size:1.05rem;color:var(--main-dark);cursor:pointer;
+}
+.nav-list{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.42rem .72rem;border-radius:9px;font-size:.94rem;color:var(--text);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus{background:var(--accent-soft);color:var(--main-dark);text-decoration:none}
+
+/* —— 主视觉 —— */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#12414a 0%,#1d5f6b 58%,#2a7f86 100%);
+  color:#fff;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:4.2rem 1.2rem 4.6rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero h1{font-size:2.15rem;line-height:1.35;margin:0 0 .9rem;letter-spacing:.5px}
+.hero p.lead{font-size:1.02rem;color:#dff0f2;margin:0 0 1.5rem;max-width:34em}
+.hero .tag-row{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.tag{
+  font-size:.82rem;padding:.28rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#eafaff;
+}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#cf6a2f;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.22)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-figure img{
+  border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.18);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+
+/* —— 通用区块 —— */
+section{padding:3.4rem 1.2rem}
+.wrap{max-width:1180px;margin:0 auto}
+.sec-head{margin-bottom:1.9rem;max-width:42em}
+.sec-head h2{font-size:1.62rem;margin:0 0 .55rem;color:var(--main-dark);letter-spacing:.4px}
+.sec-head p{margin:0;color:var(--muted);font-size:.97rem}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+
+/* 数据条 */
+.stats{
+  background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:1.6rem 1.2rem;
+}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;max-width:1180px;margin:0 auto;text-align:center}
+.stat b{display:block;font-size:1.7rem;color:var(--main);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* 产品网格 */
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(18,65,74,.16);border-color:#b9d3d8}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--main-dark)}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.meta{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin-top:.15rem;font-size:.8rem;color:var(--muted)}
+.pill{background:var(--accent-soft);color:#8c4a22;padding:.1rem .55rem;border-radius:999px;font-size:.78rem}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.65rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfdfd;color:var(--main-dark);
+  border-radius:9px;padding:.32rem .68rem;font-size:.8rem;cursor:pointer;
+  transition:background .18s,border-color .18s,color .18s;
+}
+.mini-btn:hover{background:var(--accent-soft);border-color:#e3bda5}
+.mini-btn[aria-pressed="true"],.mini-btn.on{background:var(--main);color:#fff;border-color:var(--main)}
+
+/* 工具条 */
+.toolbar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:11px;padding:.35rem .7rem;flex:1 1 240px;min-width:0;
+}
+.search-box input{
+  border:none;outline:none;font-size:.92rem;flex:1;background:transparent;color:var(--text);min-width:0;
+}
+.filter-chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .85rem;
+  font-size:.83rem;color:var(--muted);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--main);color:var(--main-dark)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.no-result{display:none;padding:1.4rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* 工艺/流程 */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.flow-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem;
+  position:relative;overflow:hidden;transition:border-color .2s,transform .2s;
+}
+.flow-item:hover{border-color:#b9d3d8;transform:translateY(-4px)}
+.flow-item::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;right:.6rem;top:-.2rem;font-size:2.6rem;font-weight:800;color:#eaf2f4;
+}
+.flow-item h3{font-size:1rem;margin:0 0 .45rem;color:var(--main-dark);position:relative}
+.flow-item p{font-size:.88rem;color:var(--muted);margin:0;position:relative}
+
+/* 图文交错 */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.split.reverse .split-media{order:2}
+.split-media img{border-radius:16px;box-shadow:var(--shadow);object-fit:cover;width:100%;aspect-ratio:4/3}
+.split-text h2{font-size:1.5rem;margin:0 0 .8rem;color:var(--main-dark)}
+.split-text p{font-size:.95rem;color:#3c5157;margin:0 0 .8rem}
+.feature-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.55rem}
+.feature-list li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;color:#33484e;
+  background:#fff;border:1px solid var(--line);border-radius:11px;padding:.6rem .8rem;
+}
+.feature-list li::before{content:"◆";color:var(--accent);font-size:.75rem;margin-top:.45rem}
+
+/* 资讯列表 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  display:flex;flex-direction:column;gap:.5rem;transition:box-shadow .2s,transform .2s;
+}
+.news-card:hover{box-shadow:0 12px 26px rgba(18,65,74,.14);transform:translateY(-4px)}
+.news-card .date{font-size:.79rem;color:var(--accent);font-weight:600;letter-spacing:.5px}
+.news-card h3{font-size:1.02rem;margin:0;color:var(--main-dark);line-height:1.55}
+.news-card p{font-size:.88rem;color:var(--muted);margin:0}
+
+/* 评论区 */
+.comments-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-item{padding:.85rem 0;border-bottom:1px dashed var(--line);display:flex;gap:.8rem}
+.comment-item:last-child{border-bottom:none}
+.avatar{
+  width:2.4rem;height:2.4rem;border-radius:50%;background:linear-gradient(135deg,var(--main),#3d9aa3);
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;flex:none;
+}
+.comment-body strong{display:block;font-size:.9rem;color:var(--main-dark)}
+.comment-body span.time{font-size:.76rem;color:#8a9ba1}
+.comment-body p{margin:.25rem 0 0;font-size:.9rem;color:#33484e}
+.comment-more{display:none}
+.comment-more.show{display:flex}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-size:.97rem;font-weight:600;color:var(--main-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{background:#f5fafb}
+.faq-q .icon{color:var(--accent);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.9rem;color:var(--muted)}
+.faq-item.open .faq-a{display:block}
+
+/* 联系区 */
+.contact{
+  background:linear-gradient(140deg,#12414a,#1d5f6b);color:#fff;
+}
+.contact .sec-head h2,.contact .sec-head p{color:#fff}
+.contact .sec-head p{color:#cfe6e9}
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.contact-cards{display:grid;gap:.9rem}
+.contact-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:13px;
+  padding:.95rem 1.1rem;display:flex;gap:.8rem;align-items:flex-start;
+}
+.contact-card b{display:block;font-size:.95rem;margin-bottom:.15rem}
+.contact-card span{font-size:.88rem;color:#cfe6e9}
+.contact-form{background:#fff;border-radius:16px;padding:1.3rem;color:var(--text)}
+.contact-form label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.3rem}
+.contact-form input,.contact-form textarea,.contact-form select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;
+  font-size:.92rem;font-family:inherit;margin-bottom:.85rem;background:#fbfdfd;color:var(--text);
+}
+.contact-form textarea{min-height:96px;resize:vertical}
+.form-note{font-size:.82rem;color:var(--muted);margin:.2rem 0 .9rem}
+.form-msg{font-size:.86rem;color:var(--main);font-weight:600;min-height:1.4em}
+
+/* 页脚 */
+footer{background:#0f333a;color:#c6dadd;padding:2.2rem 1.2rem 1.4rem;font-size:.88rem}
+.foot-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.foot-grid a{color:#a9c8cc}
+.foot-grid a:hover{color:#fff}
+.foot-list{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+.foot-bottom{
+  max-width:1180px;margin:1.6rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb1b6;
+}
+
+/* Toast + 回到顶部 */
+#toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:rgba(18,65,74,.96);color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  box-shadow:0 8px 22px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--main);color:#fff;font-size:1.05rem;cursor:pointer;z-index:80;
+  box-shadow:0 8px 20px rgba(18,65,74,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--main-dark)}
+
+/* —— 响应式 —— */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 1.2rem 3.4rem}
+  .hero h1{font-size:1.85rem}
+  .card-grid{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .split.reverse .split-media{order:0}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-list{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:.4rem .8rem .8rem;display:none;
+    box-shadow:0 12px 24px rgba(18,65,74,.14);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .6rem;border-radius:8px}
+  .site-header .nav-wrap{position:relative}
+  .hero h1{font-size:1.55rem}
+  .hero p.lead{font-size:.95rem}
+  .card-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 1rem}
+  .sec-head h2{font-size:1.35rem}
+  .split-text h2{font-size:1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top"><span class="mark">九</span>天美九一制品厂</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#products">产品中心</a></li>
+        <li><a href="#process">工艺流程</a></li>
+        <li><a href="#quality">品质体系</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>天美九一制品厂：工业密封件定制与精密橡塑加工</h1>
+        <p class="lead">天美九一制品厂深耕橡塑制品领域十余年，围绕密封圈、硅胶件、聚氨酯耐磨件提供从配方设计、模具开发到批量生产的一站式解决方案，服务机械、能源、食品与汽车配套等多元场景。</p>
+        <div class="tag-row">
+          <span class="tag">橡胶密封圈</span>
+          <span class="tag">硅胶定制件</span>
+          <span class="tag">聚氨酯耐磨制品</span>
+          <span class="tag">小批量打样</span>
+          <span class="tag">稳定交期</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">提交图纸打样</a>
+          <a class="btn btn-ghost" href="#products">浏览产品目录</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70" alt="天美九一制品厂车间内正在检测的橡塑密封制品" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="stats-grid">
+      <div class="stat"><b>12 年</b><span>橡塑制品生产积累</span></div>
+      <div class="stat"><b>600+</b><span>在产模具规格</span></div>
+      <div class="stat"><b>±0.05mm</b><span>关键尺寸控制能力</span></div>
+      <div class="stat"><b>72h</b><span>常规样品交付周期</span></div>
+    </div>
+  </div>
+
+  <section id="products" aria-labelledby="prodTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Products</span>
+        <h2 id="prodTitle">天美九一制品厂产品中心</h2>
+        <p>以密封件为核心，覆盖耐油、耐高温、耐腐蚀、耐磨四大使用工况，可按图纸或样品进行配方调整与尺寸定制。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="prodSearch" style="font-size:.85rem;color:var(--muted)">搜索</label>
+          <input type="search" id="prodSearch" placeholder="输入产品名称、材质或工况，如「耐油」「氟橡胶」" aria-label="搜索产品">
+        </div>
+        <div class="filter-chips" role="group" aria-label="产品分类筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="seal">密封圈</button>
+          <button class="chip" data-filter="silicone">硅胶件</button>
+          <button class="chip" data-filter="pu">聚氨酯</button>
+          <button class="chip" data-filter="custom">定制件</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="seal" data-key="o型圈 橡胶密封圈 耐油 丁腈 氟橡胶">
+          <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=680&q=70" alt="天美九一制品厂生产的丁腈橡胶O型密封圈实物" loading="lazy" width="680" height="425">
+          <div class="card-body">
+            <h3>丁腈橡胶 O 型密封圈</h3>
+            <p>适用于液压油、矿物油工况，邵氏硬度与压缩永久变形指标稳定，常用结构尺寸均在常规模具库中。</p>
+            <div class="meta"><span class="pill">耐油</span><span>材质：NBR</span><span>硬度 60–90A</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="48">👍 喜欢 <span>48</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="seal" data-key="氟橡胶 密封圈 耐高温 化工">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=680&q=70" alt="天美九一制品厂车间中的氟橡胶耐高温密封件" loading="lazy" width="680" height="425">
+          <div class="card-body">
+            <h3>氟橡胶耐高温密封圈</h3>
+            <p>面向高温油路与化工介质工况，长期工作温度表现优异，可根据介质清单匹配不同氟含量配方。</p>
+            <div class="meta"><span class="pill">耐高温</span><span>材质：FKM</span><span>耐介质</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="36">👍 喜欢 <span>36</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="silicone" data-key="硅胶 食品级 密封 垫片 硅胶件">
+          <img src="https://images.unsplash.com/photo-1606220838315-056192d5e927?auto=format&fit=crop&w=680&q=70" alt="天美九一制品厂食品级硅胶密封垫片成品" loading="lazy" width="680" height="425">
+          <div class="card-body">
+            <h3>食品级硅胶密封垫片</h3>
+            <p>用于食品机械、饮水设备的盖板密封，无异常气味释放，表面光洁度可控，支持异形开模。</p>
+            <div class="meta"><span class="pill">食品级</span><span>材质：VMQ</span><span>异形开模</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="27">👍 喜欢 <span>27</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="pu" data-key="聚氨酯 耐磨 刮尘圈 缓冲垫">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=680&q=70" alt="天美九一制品厂聚氨酯耐磨刮尘圈与缓冲垫" loading="lazy" width="680" height="425">
+          <div class="card-body">
+            <h3>聚氨酯耐磨刮尘圈</h3>
+            <p>高耐磨与抗撕裂性能兼顾，适合往复运动机构防尘防屑，硬度与颜色可按客户装配要求定制。</p>
+            <div class="meta"><span class="pill">耐磨</span><span>材质：PU</span><span>刮尘/缓冲</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="31">👍 喜欢 <span>31</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="custom" data-key="定制件 异形 模压 小批量 打样">
+          <img src="https://images.unsplash.com/photo-1581093458791-9d42e3c7e117?auto=format&fit=crop&w=680&q=70" alt="天美九一制品厂工程师查看异形橡胶件模具图纸" loading="lazy" width="680" height="425">
+          <div class="card-body">
+            <h3>异形橡胶模压定制件</h3>
+            <p>依据客户三维图或实样开发模具，小批量试产与量产衔接顺畅，模具寿命与腔数可灵活配置。</p>
+            <div class="meta"><span class="pill">定制</span><span>模压成型</span><span>小批量可行</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="42">👍 喜欢 <span>42</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="seal" data-key="组合密封 液压 密封组件 耐压">
+          <img src="https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?auto=format&fit=crop&w=680&q=70" alt="天美九一制品厂液压设备用组合密封组件" loading="lazy" width="680" height="425">
+          <div class="card-body">
+            <h3>液压组合密封组件</h3>
+            <p>多件套结构协同工作，兼顾密封与导向功能，装配公差控制严格，适用于中高压液压缸体。</p>
+            <div class="meta"><span class="pill">耐压</span><span>组合结构</span><span>装配友好</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-likes="39">👍 喜欢 <span>39</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="no-result" id="noResult">未找到匹配的产品，请尝试更换关键词或选择其他分类。</p>
+    </div>
+  </section>
+
+  <section id="process" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2>从图纸到成品的四步协同流程</h2>
+        <p>天美九一制品厂把沟通、试模、量产与检验串成一条可追溯链路，减少反复修改带来的时间成本。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-item">
+          <h3>工况沟通</h3>
+          <p>明确介质、温度、压力与装配方式，确认材质路线与寿命预期，输出可执行的技术方案。</p>
+        </div>
+        <div class="flow-item">
+          <h3>模具开发</h3>
+          <p>依据三维数据或实样进行模具设计与腔数规划，同步确定分型面与脱模方式。</p>
+        </div>
+        <div class="flow-item">
+          <h3>打样确认</h3>
+          <p>小批量试产并提交尺寸报告与外观样件，客户确认后锁定工艺参数进入量产。</p>
+        </div>
+        <div class="flow-item">
+          <h3>批量交付</h3>
+          <p>按批次抽检、包装防护与物流跟踪，交付记录与检验数据可随货提供给客户存档。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=800&q=70" alt="天美九一制品厂实验室中进行橡塑材料性能检测" loading="lazy" width="800" height="600">
+        </div>
+        <div class="split-text">
+          <span class="kicker">Quality</span>
+          <h2>品质体系与检测能力</h2>
+          <p>天美九一制品厂将配方稳定性与尺寸一致性视作核心竞争力。每一批胶料在投产前完成硬度、拉伸与密度等基础项目确认，确保批次之间不出现性能漂移。</p>
+          <p>针对密封类产品，我们额外关注压缩永久变形与耐介质性能；针对耐磨件，则重点验证撕裂强度与动态使用表现。检测数据与生产批次一一对应，便于客户在后续追溯中快速定位问题。</p>
+          <ul class="feature-list">
+            <li>原料入厂登记与留样，胶料批次可倒查至供应商</li>
+            <li>关键尺寸以二次元与专用检具双重校核</li>
+            <li>首件确认与过程巡检双岗并行，减少批量偏差</li>
+            <li>出货前按客户要求提供检验报告与包装清单</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="split reverse">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=70" alt="天美九一制品厂生产车间内的模压设备与操作人员" loading="lazy" width="800" height="600">
+        </div>
+        <div class="split-text">
+          <span class="kicker">Factory</span>
+          <h2>生产车间与交期保障</h2>
+          <p>天美九一制品厂配置模压、挤出与后道修整等多条产线，可根据订单结构灵活调配产能。常规规格在模具库范围内可直接排产，新开模项目则按评审顺序安排试模时间。</p>
+          <p>交期承诺建立在可预期的排产节奏上：样品阶段通常可在三个工作日内反馈，量产订单依据数量与工艺复杂度分层安排。对于紧急补货的客户，我们提供加急通道并同步告知实际可行时间，避免模糊承诺。</p>
+          <ul class="feature-list">
+            <li>常规模具规格覆盖广，减少重复开模等待</li>
+            <li>打样与量产参数分离管理，量产稳定性更高</li>
+            <li>包装方式可按客户仓储条件调整</li>
+            <li>多批次连续供货保持一致的外观与手感</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insights</span>
+        <h2>行业资讯与技术观察</h2>
+        <p>围绕橡塑材料选型、密封结构设计与加工工艺，天美九一制品厂持续整理一线经验，供设计与采购团队参考。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <span class="date">2026-11-18</span>
+          <h3>如何为液压系统挑选合适的密封圈材质</h3>
+          <p>介质种类、工作温度与压力曲线是三项决定性因素。丁腈橡胶在常规矿物油中经济可靠，而高温或含添加剂的介质往往需要转向氟橡胶。</p>
+        </article>
+        <article class="news-card">
+          <span class="date">2026-10-27</span>
+          <h3>硅胶件表面光洁度对密封效果的影响</h3>
+          <p>模具抛光程度决定成品表面状态，光洁度过低会产生微渗漏通道，过高则可能影响脱模与装配手感，需要与结构设计共同平衡。</p>
+        </article>
+        <article class="news-card">
+          <span class="date">2026-09-30</span>
+          <h3>聚氨酯耐磨件的硬度并非越高越好</h3>
+          <p>硬度提升能增强抗磨表现，但会牺牲回弹与抗撕裂性能。实际选型中应结合运动频率与负载方向综合判断。</p>
+        </article>
+        <article class="news-card">
+          <span class="date">2026-09-12</span>
+          <h3>小批量打样如何控制模具投入</h3>
+          <p>合理的腔数规划与简化结构设计，可以在保证验证效果的前提下显著降低试制成本，缩短项目启动周期。</p>
+        </article>
+        <article class="news-card">
+          <span class="date">2026-08-21</span>
+          <h3>压缩永久变形指标的读法与用途</h3>
+          <p>该指标反映材料在长期受压后的恢复能力，是判断密封件是否能在长期装配状态下维持密封力的重要参考。</p>
+        </article>
+        <article class="news-card">
+          <span class="date">2026-08-05</span>
+          <h3>密封件装配工艺中的常见失误</h3>
+          <p>毛刺未清理、螺纹处未加保护、润滑剂选择不当，都会在使用初期造成切伤或溶胀，装配环节的细节同样值得重视。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Reviews</span>
+        <h2>客户与工程师的使用反馈</h2>
+        <p>来自设备制造、流体控制与自动化工装领域的合作反馈，集中在打样响应速度与批次一致性两方面。</p>
+      </div>
+      <div class="comments-box">
+        <div class="comment-item">
+          <div class="avatar">李</div>
+          <div class="comment-body">
+            <strong>李工 · 液压设备制造</strong>
+            <span class="time">2026-11-20</span>
+            <p>图纸发出后很快给了材质建议，样品尺寸与图纸吻合，装机测试没有再出现渗漏问题，后续几批供货状态也保持一致。</p>
+          </div>
+        </div>
+        <div class="comment-item">
+          <div class="avatar">周</div>
+          <div class="comment-body">
+            <strong>周经理 · 食品机械配套</strong>
+            <span class="time">2026-10-15</span>
+            <p>硅胶垫片的气味和外观都符合我们的验收要求，异形模具开得比较顺利，小批量试产阶段也没有额外增加试模费。</p>
+          </div>
+        </div>
+        <div class="comment-item comment-more" data-more>
+          <div class="avatar">陈</div>
+          <div class="comment-body">
+            <strong>陈主管 · 自动化产线</strong>
+            <span class="time">2026-09-22</span>
+            <p>聚氨酯刮尘圈在往复机构上用了较长周期，磨损量在预期范围内，硬度调整后的版本装配手感也更合适。</p>
+          </div>
+        </div>
+        <div class="comment-item comment-more" data-more>
+          <div class="avatar">吴</div>
+          <div class="comment-body">
+            <strong>吴工 · 化工泵阀</strong>
+            <span class="time">2026-08-30</span>
+            <p>氟橡胶密封圈在高温工况下表现稳定，交付时附带了批次检验数据，方便我们做供应商资料归档。</p>
+          </div>
+        </div>
+        <div class="comment-item comment-more" data-more>
+          <div class="avatar">赵</div>
+          <div class="comment-body">
+            <strong>赵女士 · 医疗器械配件</strong>
+            <span class="time">2026-08-11</span>
+            <p>需要的小批量异形件数量不多，天美九一制品厂还是配合完成了打样，包装防护也做得比较细致。</p>
+          </div>
+        </div>
+        <div style="padding-top:.9rem">
+          <button class="mini-btn" id="moreCommentsBtn">展开更多反馈</button>
+          <button class="mini-btn" id="copyLinkBtn">复制本页链接</button>
+          <button class="mini-btn" id="shareBtn">分享给同事</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于天美九一制品厂的常见问题</h2>
+        <p>以下问题来自客户在询价与打样阶段的常见疑问，如仍有不清楚的细节，欢迎直接联系我们沟通。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有现成模具，最小起订量是多少？<span class="icon">＋</span></button>
+          <div class="faq-a">新开模项目通常以小批量试产作为起点，具体数量与产品尺寸、模具结构相关。我们会先评估腔数方案，再给出试产数量建议，尽量降低首次投入压力。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否根据使用工况推荐材质？<span class="icon">＋</span></button>
+          <div class="faq-a">可以。您只需提供接触介质、工作温度、压力条件与装配方式，天美九一制品厂会给出材质建议并说明可能的取舍，必要时可先做样件验证。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">样品交付一般需要多长时间？<span class="icon">＋</span></button>
+          <div class="faq-a">常规模具范围内的样品通常在三个工作日内完成；需要新开模的项目会先确认模具评审安排，并在试模完成后第一时间寄送样件与尺寸报告。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">量产后如何保证批次一致？<span class="icon">＋</span></button>
+          <div class="faq-a">量产阶段会固定胶料配方与工艺参数，并保持首件确认与过程巡检，关键尺寸按批次记录，确保相邻批次之间的外观与性能表现稳定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否提供检验报告与合格证明？<span class="icon">＋</span></button>
+          <div class="faq-a">可按客户要求随货提供批次检验数据与包装清单，检测项目依据产品类别与验收标准确定，便于客户完成入库与供应商审核流程。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Contact</span>
+        <h2>与天美九一制品厂取得联系</h2>
+        <p>发送图纸、样品图片或工况说明，我们会在工作时间内给出可执行的材质与工艺建议。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div>📞</div>
+            <div><b>业务咨询</b><span>0710-8866 912，工作日 08:30–18:00 均有专人接听</span></div>
+          </div>
+          <div class="contact-card">
+            <div>✉️</div>
+            <div><b>邮件询价</b><span>sales@tianmeijiuyi.example，图纸建议附上材质与数量说明</span></div>
+          </div>
+          <div class="contact-card">
+            <div>🏭</div>
+            <div><b>生产地址</b><span>湖北区域橡塑制品产业园，支持预约到厂验厂与看样</span></div>
+          </div>
+          <div class="contact-card">
+            <div>⏱️</div>
+            <div><b>响应时间</b><span>常规询价当日回复，打样方案两个工作日内确认</span></div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <label for="cfName">称呼</label>
+          <input id="cfName" name="name" type="text" placeholder="请输入您的称呼" required>
+          <label for="cfType">需求类型</label>
+          <select id="cfType" name="type">
+            <option>密封圈定制</option>
+            <option>硅胶件定制</option>
+            <option>聚氨酯耐磨件</option>
+            <option>异形件开模打样</option>
+          </select>
+          <label for="cfMsg">工况与数量说明</label>
+          <textarea id="cfMsg" name="msg" placeholder="例如：液压缸用密封圈，介质为矿物油，工作温度 80℃，首批 500 件，需要开模"></textarea>
+          <p class="form-note">提交后仅为前端演示反馈，公司会依据您提供的信息安排对接。</p>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h4>天美九一制品厂</h4>
+      <p style="margin:0;color:#a9c8cc">专注工业密封件定制生产与精密橡塑加工，涵盖橡胶密封圈、硅胶件与聚氨酯耐磨制品的设计、打样与批量供应。</p>
+    </div>
+    <div>
+      <h4>产品方向</h4>
+      <ul class="foot-list">
+        <li><a href="#products">橡胶密封圈</a></li>
+        <li><a href="#products">食品级硅胶件</a></li>
+        <li><a href="#products">聚氨酯耐磨件</a></li>
+        <li><a href="#products">异形模压定制</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul class="foot-list">
+        <li><a href="#process">工艺流程</a></li>
+        <li><a href="#quality">品质体系</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系我们</h4>
+      <ul class="foot-list">
+        <li>电话：0710-8866 912</li>
+        <li>邮箱：sales@tianmeijiuyi.example</li>
+        <li>地址：湖北区域橡塑制品产业园</li>
+        <li><a href="#contact">在线提交需求</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 天美九一制品厂 · 工业密封件定制与橡塑加工</span>
+    <span>页面内容最后更新：2026-12-03</span>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 分类筛选 */
+  var searchInput = document.getElementById('prodSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (currentFilter === 'all') || (card.getAttribute('data-cat') === currentFilter);
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('on');
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var span = btn.querySelector('span');
+      span.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  var moreCommentsBtn = document.getElementById('moreCommentsBtn');
+  var moreItems = Array.prototype.slice.call(document.querySelectorAll('.comment-more'));
+  moreCommentsBtn.addEventListener('click', function(){
+    var expanded = moreCommentsBtn.getAttribute('data-open') === 'true';
+    moreItems.forEach(function(item){ item.classList.toggle('show', !expanded); });
+    moreCommentsBtn.setAttribute('data-open', expanded ? 'false' : 'true');
+    moreCommentsBtn.textContent = expanded ? '展开更多反馈' : '收起更多反馈';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('已生成分享提示，可将本页链接发送给同事');
+  });
+
+  /* FAQ 折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 表单前端反馈 */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cfName').value.trim();
+    var msg = document.getElementById('cfMsg').value.trim();
+    if(!name || !msg){
+      formMsg.textContent = '请先填写称呼与工况说明，方便我们准确回复。';
+      formMsg.style.color = '#c04a2c';
+      return;
+    }
+    formMsg.textContent = '已收到您的需求，天美九一制品厂将在工作时间内与您联系。';
+    formMsg.style.color = 'var(--main)';
+    toast('需求已提交，感谢您的信任');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "天美九一制品厂",
+  "description": "天美九一制品厂专注工业密封件定制生产与精密橡塑加工，提供橡胶密封圈、硅胶件、聚氨酯制品的研发、打样与批量生产服务。",
+  "url": "https://tianmeijiuyi.example/",
+  "telephone": "0710-8866 912",
+  "email": "sales@tianmeijiuyi.example",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "湖北",
+    "streetAddress": "橡塑制品产业园"
+  },
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "丁腈橡胶O型密封圈"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "氟橡胶耐高温密封圈"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "食品级硅胶密封垫片"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "聚氨酯耐磨刮尘圈"}}
+  ],
+  "dateModified": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天美九一制品厂",
+  "url": "https://tianmeijiuyi.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://tianmeijiuyi.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
